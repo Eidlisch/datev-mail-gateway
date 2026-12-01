@@ -1,0 +1,12 @@
+services:
+  datev-gateway:
+    build: .
+    container_name: datev-mail-gateway
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+      - "25:25"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/data
