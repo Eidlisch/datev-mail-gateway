@@ -57,6 +57,19 @@ docker compose up -d
 
 ---
 
+## 📸 Скриншоты
+
+### Журнал писем и статусы доставки
+![Журнал писем](screenshots/screenshot-logs.png)
+
+### Статистика по почтовым ящикам
+![Статистика](screenshots/screenshot-stats.png)
+
+### Вход и 2FA
+![Вход с 2FA](screenshots/screenshot-login.png)
+
+---
+
 ## 📄 Лицензия
 
 MIT License — разработчик Alexander Eidlish.

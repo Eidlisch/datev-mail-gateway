@@ -57,6 +57,19 @@ docker compose up -d
 
 ---
 
+## 📸 Screenshots
+
+### E-Mail-Protokoll & Versandstatus
+![E-Mail-Protokoll](screenshots/screenshot-logs.png)
+
+### Versandstatistik nach Postfach
+![Statistik](screenshots/screenshot-stats.png)
+
+### Anmeldung & 2FA
+![Anmeldung mit 2FA](screenshots/screenshot-login.png)
+
+---
+
 ## 📄 Lizenz
 
 MIT License — entwickelt von Alexander Eidlish.

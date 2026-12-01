@@ -57,6 +57,19 @@ Open `http://localhost:8080`, log in with your `ADMIN_EMAIL` / `ADMIN_PASSWORD`,
 
 ---
 
+## 📸 Screenshots
+
+### Mail Log & Delivery Status
+![Mail Log](screenshots/screenshot-logs.png)
+
+### Per-Mailbox Statistics
+![Mailbox Statistics](screenshots/screenshot-stats.png)
+
+### Login & 2FA
+![Login with 2FA](screenshots/screenshot-login.png)
+
+---
+
 ## 📄 License
 
 MIT License — developed by Alexander Eidlish.
